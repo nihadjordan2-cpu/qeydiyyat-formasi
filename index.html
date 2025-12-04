@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animasiyalı Qara Qeydiyyat Forması</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <div class="registration-container">
+        <h2>Hesab Yarat</h2>
+        <form id="registrationForm" class="registration-form">
+            
+            <div class="form-group">
+                <label for="username">Tam Adınız</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">E-mail Ünvanınız</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Parol</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            
+            <button type="submit" class="btn">Qeydiyyatdan Keç</button>
+        </form>
+    </div>
+
+    <script>
+        document.getElementById('registrationForm').addEventListener('submit', function(event) {
+            // Formun standart göndərilməsinin qarşısını alır
+            event.preventDefault(); 
+
+            // İstifadəçiyə bildiriş
+            alert('Qeydiyyat Uğurla Tamamlandı! Yönləndirilirsiniz...');
+
+            // Təyin etdiyiniz linkə avtomatik yönləndirmə
+            window.location.href = 'https://gofile.io/d/TBwbhe';
+        });
+    </script>
+
+</body>
+</html>

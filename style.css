@@ -1,0 +1,116 @@
+/* ƏSAS RESET VƏ LAYOUT */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: 'Arial', sans-serif; 
+    /* YENİ: Tünd qara fon */
+    background-color: #121212; 
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    min-height: 100vh; 
+}
+
+/* ANIMASIYA KEYFRAMES (Formanın səhifəyə girişi) */
+@keyframes slideIn {
+    0% {
+        opacity: 0; 
+        transform: translateY(-50px); 
+    }
+    100% {
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+
+/* FORMA CONTAINER DİZAYNI */
+.registration-container {
+    max-width: 400px;
+    width: 100%;
+    padding: 30px;
+    /* YENİ: Formanın daxili fonu bir az daha açıq tünd rəng */
+    background-color: #1e1e1e; 
+    border-radius: 10px; 
+    /* Kölgəni tünd fonda görmək üçün daha parlaq edirik */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5); 
+    
+    animation: slideIn 0.8s ease-out forwards; 
+}
+
+/* BAŞLIQ */
+.registration-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    /* YENİ: Başlığı ağ rəngdə edirik */
+    color: #ffffff; 
+    /* Vurğu rəngi (Mavi-yaşıl/Cyan) */
+    border-bottom: 2px solid #00BCD4; 
+    padding-bottom: 10px;
+}
+
+/* GİRİŞ SAHƏLƏRİ VƏ ETİKETLƏR */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block; 
+    margin-bottom: 8px;
+    font-weight: bold;
+    /* YENİ: Etiketləri açıq boz edirik */
+    color: #b0b0b0; 
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    /* YENİ: Input fonunu tünd, kənar xəttini isə açıq edirik */
+    background-color: #2b2b2b;
+    color: #ffffff; /* Daxil edilən mətni ağ edirik */
+    border: 1px solid #444; 
+    border-radius: 4px;
+    box-sizing: border-box; 
+    
+    transition: all 0.3s ease; 
+}
+
+/* INPUT FOKUS ANIMASIYASI (klikləyəndə) */
+.form-group input:focus {
+    /* YENİ: Vurğu rəngi ilə çərçivə */
+    border-color: #00BCD4; 
+    /* YENİ: Parlaq vurğu kölgəsi */
+    box-shadow: 0 0 8px rgba(0, 188, 212, 0.6); 
+    transform: scale(1.01); 
+    outline: none; 
+}
+
+/* DÜYMƏ DİZAYNI */
+.btn {
+    width: 100%; 
+    padding: 12px;
+    /* YENİ: Düymənin fonu vurğu rəngi */
+    background-color: #00BCD4; 
+    color: #1e1e1e; /* Düymənin üstündəki mətn tünd olsun */
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+/* DÜYMƏ HOVER */
+.btn:hover {
+    background-color: #00acc1; /* Tündləşmiş vurğu rəngi */
+}
+
+/* DÜYMƏ ACTIVE (BASILMA) ANIMASIYASI */
+.btn:active {
+    background-color: #0097a7; 
+    transform: scale(0.98); 
+}
